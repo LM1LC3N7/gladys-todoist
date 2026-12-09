@@ -49,3 +49,4 @@
   resource), for the users who prefer them to due times.
 - Webhooks through Gladys Plus would need an OAuth app registered with
   Doist: worth it only if the 2-minute sync proves too slow.
+- Official logo (rule of Louis 2026-12-05): forbidden for our cover. Press kit https://todoist.com/press (https://www.todoist.com/brand-assets/todoist-logo.zip, Brand Guidelines PDF): "Don't box it in: don't put the logo inside extra shapes such as circles, badges or outlined frames", "Don't alter or add elements"; our cover puts the logo on a white card. Owner read in the footer of todoist.com: Todoist Inc. (terms: "owned and operated by Todoist").

@@ -4,8 +4,7 @@
 It brings your [Todoist](https://www.todoist.com/) tasks into Gladys: a
 dashboard widget with the tasks of the day, scene actions to add, complete
 and read tasks, and scene triggers when a task is due, added or completed.
-It uses the official Todoist API v1 with your personal API token. Todoist is
-a trademark of Doist.
+It uses the official Todoist API v1 with your personal API token.
 
 ## What you get
 
@@ -117,3 +116,5 @@ The API token is sent only to Todoist, never logged. Of your account, the
 integration keeps in memory the tasks, the project names, the time zone and
 the language; the email and the other settings Todoist sends are dropped at
 once. Nothing is written on disk.
+
+Todoist and its logo are trademarks of Todoist Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Todoist Inc.

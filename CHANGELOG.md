@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Todoist (no logo: its brand guidelines forbid boxing the logo or adding elements)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security

@@ -5,7 +5,7 @@ amène vos tâches [Todoist](https://www.todoist.com/) dans Gladys : un widget
 de tableau de bord avec les tâches du jour, des actions de scène pour
 ajouter, terminer et lire des tâches, et des déclencheurs de scène quand une
 tâche arrive à échéance, est ajoutée ou terminée. Il utilise l'API officielle
-Todoist v1 avec votre jeton d'API personnel. Todoist est une marque de Doist.
+Todoist v1 avec votre jeton d'API personnel.
 
 ## Ce que vous obtenez
 
@@ -124,3 +124,5 @@ Le jeton d'API n'est envoyé qu'à Todoist, jamais journalisé. De votre compte,
 l'intégration garde en mémoire les tâches, les noms des projets, le fuseau
 horaire et la langue ; l'e-mail et les autres réglages envoyés par Todoist
 sont aussitôt écartés. Rien n'est écrit sur le disque.
+
+Todoist et son logo sont des marques de Todoist Inc. Cette intégration est non officielle, sans lien avec Todoist Inc. ni approuvée par Todoist Inc.
