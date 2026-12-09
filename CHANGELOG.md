@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Todoist (no logo: its brand guidelines forbid boxing the logo or adding elements)
@@ -48,6 +50,7 @@ the notes of the version's GitHub Release.
   Gladys fire none of them.
 - "Test the account" button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-todoist/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-todoist/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-todoist/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-todoist/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-todoist/releases/tag/v0.1.1
