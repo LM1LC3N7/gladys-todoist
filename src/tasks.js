@@ -8,6 +8,7 @@
 
 import { MAX_EVENT_TEXT, PRIORITIES } from './constants.js';
 import { localParts, nextDate, zonedToInstant } from './time.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pad = (n) => String(n).padStart(2, '0');
 export const bounded = (text, max = MAX_EVENT_TEXT) => String(text ?? '').slice(0, max);
@@ -169,7 +170,7 @@ export function dueText(info, ctx, language = 'en') {
     day = words.yesterday;
   } else {
     const [y, m, d] = info.date.split('-').map(Number);
-    day = new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+    day = dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
       weekday: 'short',
       day: 'numeric',
       month: 'short',
